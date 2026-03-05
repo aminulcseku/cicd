@@ -1,0 +1,37 @@
+<!DOCTYPE html> 
+<html>
+<head>
+<title>jQuery live() method</title>
+<script src =
+"https://ajax.googleapis.com/ajax/libs/jquery/1.6.1/jquery.min.js"></script>
+<script>
+	
+$(document).ready(function() {
+
+	$('div').live('click', function( event ){
+		alert('GeeksforGeeks');
+	});
+
+});
+
+</script>
+<style>
+	.div{
+		width: 50px; 
+			height: 50px; 
+			margin: 10px; 
+			float: left; 
+			border: 2px solid black;	 
+	}
+</style>
+</head>
+<body>
+<h1 style="color:green">GeeksforGeeks</h1> 
+	
+<p>Click on any square to see the output:</p>
+
+<div class="div" style="background-color:#99f;"></div>
+<div class="div" style="background-color:#8f8;"></div>
+<div class="div" style="background-color:orange;"></div>
+</body>
+</html>
